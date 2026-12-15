@@ -16,6 +16,7 @@ app.use(
       const allowedOrigins = [
         "http://localhost:5173",
         "http://localhost:5178",
+        "https://enterprise-task-manager-six.vercel.app",
         process.env.CLIENT_URL,
       ].filter(Boolean);
 
